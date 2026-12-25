@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 180" width="1920" height="180" preserveAspectRatio="xMidYMid meet">
+  <title>Straight Dirt Trail (Tileable)</title>
+  <defs>
+    <linearGradient id="trailGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C6802A"/>
+      <stop offset="45%" stop-color="#E79D52"/>
+      <stop offset="100%" stop-color="#C6802A"/>
+    </linearGradient>
+  </defs>
+  <g id="trail-edge">
+    <path d="M0,18 Q480,8 960,18 T1920,18 L1920,162 Q1440,172 960,162 T0,162 Z" fill="#B67141"/>
+  </g>
+  <g id="trail-surface">
+    <path d="M0,32 Q480,22 960,32 T1920,32 L1920,148 Q1440,158 960,148 T0,148 Z" fill="url(#trailGrad)"/>
+  </g>
+  <g id="trail-ruts" opacity="0.35">
+    <path d="M0,62 Q480,56 960,62 T1920,62 L1920,74 Q1440,68 960,74 T0,74 Z" fill="#80593E"/>
+    <path d="M0,112 Q480,118 960,112 T1920,112 L1920,124 Q1440,130 960,124 T0,124 Z" fill="#80593E"/>
+  </g>
+</svg>

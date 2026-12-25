@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" width="480" height="560" preserveAspectRatio="xMidYMid meet">
+  <title>Broad Forest Tree</title>
+  <g id="ground-shadow">
+    <ellipse cx="240" cy="536" rx="135" ry="15" fill="#092D2A" opacity="0.3"/>
+  </g>
+  <g id="trunk">
+    <path d="M196,540 C208,455 212,375 208,295 L164,242 L180,228 L216,268 L224,200 L256,200 L264,272 L308,226 L324,242 L274,302 C270,382 276,458 292,540 Z" fill="#643E2A"/>
+    <path d="M248,295 C248,380 256,458 270,540 L292,540 C276,458 270,382 274,302 Z" fill="#4A3222" opacity="0.4"/>
+  </g>
+  <g id="canopy">
+    <circle cx="152" cy="212" r="88" fill="#205C3E"/>
+    <circle cx="326" cy="218" r="84" fill="#205C3E"/>
+    <circle cx="240" cy="146" r="108" fill="#326D49"/>
+    <circle cx="176" cy="184" r="76" fill="#497D3D"/>
+    <circle cx="300" cy="186" r="72" fill="#497D3D"/>
+    <circle cx="222" cy="120" r="68" fill="#64983D"/>
+    <circle cx="272" cy="138" r="46" fill="#64983D"/>
+  </g>
+</svg>

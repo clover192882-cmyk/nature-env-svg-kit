@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 260" width="1920" height="260" preserveAspectRatio="xMidYMid meet">
+  <title>Horizontal Mist Veil (Tileable)</title>
+  <defs>
+    <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F4DC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E0F4DC" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E0F4DC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="mist">
+    <rect width="1920" height="260" fill="url(#mistGrad)"/>
+  </g>
+</svg>

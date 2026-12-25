@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" preserveAspectRatio="xMidYMid meet">
+  <title>Dust Puff</title>
+  <g id="puff">
+    <path d="M24,82 C10,80 10,54 32,52 C38,26 76,20 96,42 C118,32 142,46 140,66 C152,70 150,86 130,86 Z" fill="#F8D599" opacity="0.88"/>
+    <path d="M40,76 C36,56 58,44 76,54 C94,44 114,54 118,76 Z" fill="#FFFBDD" opacity="0.5"/>
+  </g>
+</svg>

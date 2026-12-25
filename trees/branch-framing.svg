@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" width="380" height="260" preserveAspectRatio="xMidYMid meet">
+  <title>Framing Foliage Branch</title>
+  <g id="wood">
+    <path d="M0,36 C86,44 176,84 268,144 L260,156 C168,98 84,66 0,66 Z" fill="#4A3222"/>
+    <path d="M132,76 C158,108 176,142 184,180 L172,182 C164,148 148,118 122,88 Z" fill="#4A3222"/>
+  </g>
+  <g id="leaves">
+    <ellipse cx="110" cy="48" rx="46" ry="26" transform="rotate(-18 110 48)" fill="#104639"/>
+    <ellipse cx="176" cy="86" rx="52" ry="28" transform="rotate(14 176 86)" fill="#205C3E"/>
+    <ellipse cx="252" cy="138" rx="56" ry="30" transform="rotate(26 252 138)" fill="#205C3E"/>
+    <ellipse cx="308" cy="176" rx="46" ry="24" transform="rotate(32 308 176)" fill="#326D49"/>
+    <ellipse cx="172" cy="174" rx="42" ry="24" transform="rotate(-24 172 174)" fill="#326D49"/>
+    <ellipse cx="222" cy="112" rx="34" ry="18" transform="rotate(18 222 112)" fill="#497D3D"/>
+  </g>
+</svg>

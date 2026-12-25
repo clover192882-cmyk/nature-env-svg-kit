@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 620" width="340" height="620" preserveAspectRatio="xMidYMid meet">
+  <title>Tall Woodland Tree</title>
+  <g id="ground-shadow">
+    <ellipse cx="170" cy="596" rx="95" ry="12" fill="#092D2A" opacity="0.3"/>
+  </g>
+  <g id="trunk">
+    <path d="M144,600 C150,480 152,360 150,248 L120,210 L132,198 L156,226 L160,164 L182,164 L186,232 L212,202 L224,214 L192,256 C190,368 194,485 202,600 Z" fill="#643E2A"/>
+    <path d="M174,250 C174,368 178,485 186,600 L202,600 C194,485 190,368 192,256 Z" fill="#4A3222" opacity="0.4"/>
+  </g>
+  <g id="canopy">
+    <ellipse cx="170" cy="212" rx="112" ry="82" fill="#205C3E"/>
+    <ellipse cx="166" cy="176" rx="96" ry="74" fill="#326D49"/>
+    <ellipse cx="172" cy="134" rx="76" ry="64" fill="#497D3D"/>
+    <ellipse cx="158" cy="108" rx="48" ry="42" fill="#64983D"/>
+  </g>
+</svg>

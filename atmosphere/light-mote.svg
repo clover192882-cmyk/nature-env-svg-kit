@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" preserveAspectRatio="xMidYMid meet">
+  <title>Glowing Light Mote</title>
+  <defs>
+    <radialGradient id="moteGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF4BC" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#FFF4BC" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFF4BC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="mote">
+    <circle cx="24" cy="24" r="22" fill="url(#moteGrad)"/>
+    <circle cx="24" cy="24" r="5" fill="#FFFBDD"/>
+  </g>
+</svg>

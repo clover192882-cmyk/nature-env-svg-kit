@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" height="160" preserveAspectRatio="xMidYMid meet">
+  <title>Soft Morning Cloud</title>
+  <g id="cloud-shadow">
+    <path d="M46,136 C20,136 16,96 52,92 C60,52 112,46 138,68 C164,22 248,18 282,66 C322,52 368,68 370,100 C402,104 402,136 368,136 Z" fill="#FFDFA0" opacity="0.5"/>
+  </g>
+  <g id="cloud-body">
+    <path d="M48,128 C24,128 22,94 56,90 C64,54 114,48 138,68 C162,24 244,20 276,66 C316,54 360,70 362,98 C394,102 394,128 362,128 Z" fill="#FFFBDD"/>
+  </g>
+</svg>

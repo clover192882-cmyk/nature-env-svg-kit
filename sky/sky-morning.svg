@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" preserveAspectRatio="xMidYMid meet">
+  <title>Morning Sky</title>
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58B7BF" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#FFFBDD"/>
+      <stop offset="100%" stop-color="#FFDFA0"/>
+    </linearGradient>
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF5CE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFDFA0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="sky-base">
+    <rect width="1920" height="1080" fill="url(#skyGrad)"/>
+  </g>
+  <g id="sun-glow">
+    <circle cx="960" cy="760" r="520" fill="url(#sunGrad)"/>
+  </g>
+</svg>

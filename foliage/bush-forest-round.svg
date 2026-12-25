@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170" width="260" height="170" preserveAspectRatio="xMidYMid meet">
+  <title>Round Forest Bush</title>
+  <g id="shadow">
+    <ellipse cx="130" cy="154" rx="112" ry="12" fill="#092D2A" opacity="0.28"/>
+  </g>
+  <g id="foliage">
+    <path d="M22,152 C14,104 48,74 92,78 C110,34 174,30 198,74 C236,72 252,106 242,152 Z" fill="#205C3E"/>
+    <path d="M40,148 C34,108 62,86 98,88 C114,50 166,46 186,84 C214,82 228,110 222,148 Z" fill="#326D49"/>
+    <path d="M68,120 C76,92 98,86 116,90 C128,58 164,56 178,86 C192,86 202,100 202,116 C166,112 122,112 68,120 Z" fill="#497D3D"/>
+  </g>
+</svg>

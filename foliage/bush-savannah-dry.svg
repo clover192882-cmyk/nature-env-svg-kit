@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="260" height="150" preserveAspectRatio="xMidYMid meet">
+  <title>Savannah Scrub Bush</title>
+  <g id="shadow">
+    <ellipse cx="130" cy="136" rx="108" ry="10" fill="#827336" opacity="0.32"/>
+  </g>
+  <g id="foliage">
+    <path d="M24,134 C22,94 58,72 96,78 C114,42 168,40 188,78 C222,74 244,100 238,134 Z" fill="#50552A"/>
+    <path d="M44,132 C42,98 70,84 102,88 C118,58 162,56 178,86 C206,84 222,104 218,132 Z" fill="#788334"/>
+    <path d="M74,106 C86,86 112,84 128,88 C142,64 166,64 176,88 C192,88 202,98 204,108 Z" fill="#ADB13C"/>
+  </g>
+</svg>

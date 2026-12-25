@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" preserveAspectRatio="xMidYMid meet">
+  <title>Curving Dirt Trail</title>
+  <defs>
+    <linearGradient id="curveGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E79D52"/>
+      <stop offset="100%" stop-color="#C6802A"/>
+    </linearGradient>
+  </defs>
+  <g id="trail-edge">
+    <path d="M0,260 C260,250 380,150 620,110 C740,90 830,85 900,88 L900,192 C810,196 710,210 590,250 C390,320 260,390 0,400 Z" fill="#B67141"/>
+  </g>
+  <g id="trail-surface">
+    <path d="M0,278 C255,268 380,168 625,126 C745,105 832,102 900,104 L900,176 C815,180 715,196 588,236 C392,302 255,372 0,382 Z" fill="url(#curveGrad)"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 90" width="140" height="90" preserveAspectRatio="xMidYMid meet">
+  <title>Small Rock</title>
+  <g id="shadow">
+    <ellipse cx="70" cy="78" rx="56" ry="8" fill="#80593E" opacity="0.28"/>
+  </g>
+  <g id="rock">
+    <path d="M18,74 C16,44 36,22 70,18 C102,16 122,38 124,74 Z" fill="#51584C"/>
+    <path d="M26,64 C28,40 44,26 70,22 C94,20 110,36 112,56 C86,52 54,54 26,64 Z" fill="#6D7262"/>
+    <path d="M40,42 C48,28 62,24 78,24 C86,28 90,34 88,40 C72,38 56,38 40,42 Z" fill="#939684"/>
+  </g>
+</svg>

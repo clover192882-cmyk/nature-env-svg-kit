@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" width="380" height="160" preserveAspectRatio="xMidYMid meet">
+  <title>Wide Forest Shrub</title>
+  <g id="shadow">
+    <ellipse cx="190" cy="146" rx="172" ry="11" fill="#092D2A" opacity="0.28"/>
+  </g>
+  <g id="foliage">
+    <path d="M18,144 C12,104 48,78 92,86 C116,44 176,40 204,76 C234,36 296,42 316,84 C354,82 372,110 364,144 Z" fill="#104639"/>
+    <path d="M36,142 C32,110 62,92 98,96 C120,62 172,58 198,88 C226,54 282,58 302,94 C334,92 348,114 342,142 Z" fill="#205C3E"/>
+    <path d="M84,112 C94,90 120,86 140,90 C158,64 196,66 212,92 C238,62 276,66 290,94 C310,94 322,104 324,116 C250,112 166,112 84,112 Z" fill="#326D49"/>
+  </g>
+</svg>

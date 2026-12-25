@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 64" width="140" height="64" preserveAspectRatio="xMidYMid meet">
+  <title>Fallen Leaves</title>
+  <g id="leaves">
+    <ellipse cx="32" cy="38" rx="16" ry="7" transform="rotate(-14 32 38)" fill="#BD6427"/>
+    <ellipse cx="66" cy="24" rx="14" ry="6" transform="rotate(22 66 24)" fill="#D79C40"/>
+    <ellipse cx="88" cy="44" rx="17" ry="7" transform="rotate(-8 88 44)" fill="#497D3D"/>
+    <ellipse cx="114" cy="28" rx="13" ry="6" transform="rotate(30 114 28)" fill="#925023"/>
+    <ellipse cx="52" cy="48" rx="12" ry="5" transform="rotate(10 52 48)" fill="#788334"/>
+  </g>
+</svg>

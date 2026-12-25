@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" width="680" height="180" preserveAspectRatio="xMidYMid meet">
+  <title>Rolling Fog Bank</title>
+  <g id="fog-back">
+    <path d="M24,160 C8,118 52,82 112,92 C142,46 238,40 284,82 C340,26 446,32 486,86 C552,70 618,90 634,124 C666,130 668,160 630,160 Z" fill="#D0E3D1" opacity="0.55"/>
+  </g>
+  <g id="fog-front">
+    <path d="M46,162 C36,128 78,104 134,112 C172,76 266,76 306,110 C366,68 468,74 504,114 C562,104 612,122 618,162 Z" fill="#E4EBD4" opacity="0.78"/>
+  </g>
+</svg>

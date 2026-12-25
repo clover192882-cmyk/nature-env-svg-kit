@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120" preserveAspectRatio="xMidYMid meet">
+  <title>Rock Cluster</title>
+  <g id="shadow">
+    <ellipse cx="120" cy="106" rx="102" ry="10" fill="#80593E" opacity="0.28"/>
+  </g>
+  <g id="rocks">
+    <path d="M26,102 C26,72 48,46 82,44 C116,42 134,68 136,102 Z" fill="#51584C"/>
+    <path d="M36,88 C38,64 56,48 82,46 C106,46 120,62 122,82 Z" fill="#6D7262"/>
+    <path d="M116,104 C118,62 142,26 178,24 C208,24 222,58 220,104 Z" fill="#51584C"/>
+    <path d="M128,84 C132,54 150,30 176,28 C196,28 208,48 208,74 Z" fill="#6D7262"/>
+    <path d="M148,48 C156,34 168,30 182,30 C190,34 194,40 190,46 Z" fill="#939684"/>
+    <path d="M84,106 C86,88 102,76 120,76 C138,76 148,88 148,106 Z" fill="#939684"/>
+  </g>
+</svg>

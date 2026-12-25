@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modular Nature Environment SVG Kit</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #14171a; color: #e9ecef; }
+  header { padding: 18px 24px; border-bottom: 1px solid #2b3036; position: sticky; top: 0; background: #14171aee; backdrop-filter: blur(8px); z-index: 10; }
+  .header-top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+  h1 { margin: 0; font-size: 19px; font-weight: 600; }
+  .toggles { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 12px; color: #9aa5b1; }
+  .bg-btn { background: #1e2329; border: 1px solid #343b42; color: #cdd3d8; padding: 4px 9px; border-radius: 5px; cursor: pointer; font-size: 11px; }
+  .bg-btn.active { background: #3b4252; border-color: #6c7a89; color: #fff; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  input[type="search"], select { background: #1e2329; border: 1px solid #343b42; color: #fff; padding: 7px 10px; border-radius: 6px; font-size: 12px; }
+  input[type="search"] { min-width: 220px; }
+  .filter { background: #1e2329; border: 1px solid #343b42; color: #cdd3d8; padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 12px; }
+  .filter.active { background: #2f80ed; border-color: #2f80ed; color: #fff; }
+  main { padding: 20px 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+  .card { background: #1c2026; border: 1px solid #2b3036; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+  .card.hidden { display: none; }
+  .thumb { height: 170px; display: flex; align-items: center; justify-content: center; padding: 12px; overflow: hidden; }
+  body.bg-checker .thumb { background-color: #252a30; background-image: linear-gradient(45deg, #2d333b 25%, transparent 25%), linear-gradient(-45deg, #2d333b 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #2d333b 75%), linear-gradient(-45deg, transparent 75%, #2d333b 75%); background-size: 16px 16px; background-position: 0 0, 0 8px, 8px -8px, -8px 0; }
+  body.bg-dark .thumb { background: #0f1114; }
+  body.bg-light .thumb { background: #f1f3f5; }
+  .img-wrap { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+  .img-wrap img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .meta { padding: 12px; display: flex; flex-direction: column; gap: 7px; }
+  .title-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .name { font-weight: 600; font-size: 14px; color: #fff; }
+  .parallax { font-size: 11px; color: #9ecbff; background: #18293b; padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+  .desc { font-size: 12px; color: #a4adb6; }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; }
+  .tag { font-size: 11px; padding: 2px 6px; border-radius: 4px; background: #272d34; color: #cbd2d9; }
+  .tag.cat { background: #1f3a52; color: #7cc4fa; }
+  .tag.role { background: #263b2d; color: #8ce99a; }
+  .tag.tile { background: #3f2f19; color: #ffd480; }
+  .path-row { display: flex; gap: 6px; align-items: center; }
+  .path { flex: 1; font-size: 11px; color: #8b949e; background: #14171a; padding: 4px 6px; border-radius: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .copy { background: #272d34; border: 1px solid #3c444d; color: #e9ecef; font-size: 11px; padding: 4px 8px; border-radius: 4px; cursor: pointer; }
+  .copy:hover { background: #343b42; }
+</style>
+</head>
+<body class="bg-checker">
+<header>
+  <div class="header-top">
+    <h1>Modular Nature Environment SVG Kit (34 assets)</h1>
+    <div class="toggles">
+      <span>Preview bg:</span>
+      <button class="bg-btn active" data-bg="bg-checker">Checker</button>
+      <button class="bg-btn" data-bg="bg-dark">Dark</button>
+      <button class="bg-btn" data-bg="bg-light">Light</button>
+      <label style="margin-left:8px; cursor:pointer;"><input id="tileOnly" type="checkbox"> Tileable only</label>
+    </div>
+  </div>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search name, tag, or description...">
+    <button class="filter active" data-cat="all">All (34)</button><button class="filter" data-cat="sky">sky (3)</button><button class="filter" data-cat="backgrounds">backgrounds (5)</button><button class="filter" data-cat="terrain">terrain (4)</button><button class="filter" data-cat="trees">trees (5)</button><button class="filter" data-cat="foliage">foliage (6)</button><button class="filter" data-cat="ground-details">ground-details (6)</button><button class="filter" data-cat="atmosphere">atmosphere (5)</button>
+  </div>
+</header>
+<main>
+
+    <div class="card" data-category="sky" data-role="sky" data-tileable="true" data-search="sky-morning morning sky sky sky warm savannah morning sky gradient with soft horizon glow sky morning warm backdrop savannah">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="sky/sky-morning.svg" alt="Morning Sky" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">sky-morning</div>
+          <span class="parallax">p=0.0</span>
+        </div>
+        <div class="desc">Warm savannah morning sky gradient with soft horizon glow</div>
+        <div class="tags">
+          <span class="tag cat">sky</span>
+          <span class="tag role">sky</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×1080</span>
+        </div>
+        <div class="path-row">
+          <code class="path">sky/sky-morning.svg</code>
+          <button class="copy" data-copy="sky/sky-morning.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="sky" data-role="sky" data-tileable="true" data-search="sky-daylight daylight sky sky sky clean teal-to-cream daytime sky gradient sky day bright backdrop">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="sky/sky-daylight.svg" alt="Daylight Sky" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">sky-daylight</div>
+          <span class="parallax">p=0.0</span>
+        </div>
+        <div class="desc">Clean teal-to-cream daytime sky gradient</div>
+        <div class="tags">
+          <span class="tag cat">sky</span>
+          <span class="tag role">sky</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×1080</span>
+        </div>
+        <div class="path-row">
+          <code class="path">sky/sky-daylight.svg</code>
+          <button class="copy" data-copy="sky/sky-daylight.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="sky" data-role="sky" data-tileable="true" data-search="sky-forest-haze forest haze sky sky sky soft backlit forest sky haze for woodland scenes sky forest haze backlight mist">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="sky/sky-forest-haze.svg" alt="Forest Haze Sky" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">sky-forest-haze</div>
+          <span class="parallax">p=0.0</span>
+        </div>
+        <div class="desc">Soft backlit forest sky haze for woodland scenes</div>
+        <div class="tags">
+          <span class="tag cat">sky</span>
+          <span class="tag role">sky</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×1080</span>
+        </div>
+        <div class="path-row">
+          <code class="path">sky/sky-forest-haze.svg</code>
+          <button class="copy" data-copy="sky/sky-forest-haze.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="backgrounds" data-role="background" data-tileable="true" data-search="hills-distant distant hills (tileable) backgrounds background seamlessly tileable distant escarpment & rolling hills hills distant tileable seamless parallax">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="backgrounds/hills-distant.svg" alt="Distant Hills (Tileable)" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">hills-distant</div>
+          <span class="parallax">p=0.1</span>
+        </div>
+        <div class="desc">Seamlessly tileable distant escarpment & rolling hills</div>
+        <div class="tags">
+          <span class="tag cat">backgrounds</span>
+          <span class="tag role">background</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×420</span>
+        </div>
+        <div class="path-row">
+          <code class="path">backgrounds/hills-distant.svg</code>
+          <button class="copy" data-copy="backgrounds/hills-distant.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="backgrounds" data-role="background" data-tileable="true" data-search="hills-midground midground hills (tileable) backgrounds background seamlessly tileable warm olive midground hills hills midground tileable seamless parallax">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="backgrounds/hills-midground.svg" alt="Midground Hills (Tileable)" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">hills-midground</div>
+          <span class="parallax">p=0.2</span>
+        </div>
+        <div class="desc">Seamlessly tileable warm olive midground hills</div>
+        <div class="tags">
+          <span class="tag cat">backgrounds</span>
+          <span class="tag role">background</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×420</span>
+        </div>
+        <div class="path-row">
+          <code class="path">backgrounds/hills-midground.svg</code>
+          <button class="copy" data-copy="backgrounds/hills-midground.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="backgrounds" data-role="background" data-tileable="true" data-search="plains-golden golden plains (tileable) backgrounds background seamlessly tileable sunlit savannah plains in 3 depth bands plains savannah golden tileable seamless">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="backgrounds/plains-golden.svg" alt="Golden Plains (Tileable)" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">plains-golden</div>
+          <span class="parallax">p=0.3</span>
+        </div>
+        <div class="desc">Seamlessly tileable sunlit savannah plains in 3 depth bands</div>
+        <div class="tags">
+          <span class="tag cat">backgrounds</span>
+          <span class="tag role">background</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×380</span>
+        </div>
+        <div class="path-row">
+          <code class="path">backgrounds/plains-golden.svg</code>
+          <button class="copy" data-copy="backgrounds/plains-golden.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="backgrounds" data-role="midground" data-tileable="true" data-search="treeline-forest forest treeline (tileable) backgrounds midground seamlessly tileable 3-layer forest canopy treeline treeline forest tileable seamless parallax">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="backgrounds/treeline-forest.svg" alt="Forest Treeline (Tileable)" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">treeline-forest</div>
+          <span class="parallax">p=0.4</span>
+        </div>
+        <div class="desc">Seamlessly tileable 3-layer forest canopy treeline</div>
+        <div class="tags">
+          <span class="tag cat">backgrounds</span>
+          <span class="tag role">midground</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×440</span>
+        </div>
+        <div class="path-row">
+          <code class="path">backgrounds/treeline-forest.svg</code>
+          <button class="copy" data-copy="backgrounds/treeline-forest.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="backgrounds" data-role="midground" data-tileable="true" data-search="treeline-woodland woodland ridge (tileable) backgrounds midground seamlessly tileable two-tone sunlit woodland ridge woodland treeline tileable seamless parallax">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="backgrounds/treeline-woodland.svg" alt="Woodland Ridge (Tileable)" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">treeline-woodland</div>
+          <span class="parallax">p=0.35</span>
+        </div>
+        <div class="desc">Seamlessly tileable two-tone sunlit woodland ridge</div>
+        <div class="tags">
+          <span class="tag cat">backgrounds</span>
+          <span class="tag role">midground</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×360</span>
+        </div>
+        <div class="path-row">
+          <code class="path">backgrounds/treeline-woodland.svg</code>
+          <button class="copy" data-copy="backgrounds/treeline-woodland.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="terrain" data-role="ground" data-tileable="true" data-search="ground-savannah savannah ground (tileable) terrain ground seamlessly tileable savannah grass ground plane ground savannah tileable seamless">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="terrain/ground-savannah.svg" alt="Savannah Ground (Tileable)" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">ground-savannah</div>
+          <span class="parallax">p=0.85</span>
+        </div>
+        <div class="desc">Seamlessly tileable savannah grass ground plane</div>
+        <div class="tags">
+          <span class="tag cat">terrain</span>
+          <span class="tag role">ground</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×260</span>
+        </div>
+        <div class="path-row">
+          <code class="path">terrain/ground-savannah.svg</code>
+          <button class="copy" data-copy="terrain/ground-savannah.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="terrain" data-role="ground" data-tileable="true" data-search="ground-forest forest floor (tileable) terrain ground seamlessly tileable shaded forest floor ground plane ground forest tileable seamless">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="terrain/ground-forest.svg" alt="Forest Floor (Tileable)" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">ground-forest</div>
+          <span class="parallax">p=0.85</span>
+        </div>
+        <div class="desc">Seamlessly tileable shaded forest floor ground plane</div>
+        <div class="tags">
+          <span class="tag cat">terrain</span>
+          <span class="tag role">ground</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×260</span>
+        </div>
+        <div class="path-row">
+          <code class="path">terrain/ground-forest.svg</code>
+          <button class="copy" data-copy="terrain/ground-forest.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="terrain" data-role="ground" data-tileable="true" data-search="trail-dirt-straight straight dirt trail (tileable) terrain ground seamlessly tileable horizontal dirt trail with soft edges and subtle ruts trail dirt path straight tileable seamless">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="terrain/trail-dirt-straight.svg" alt="Straight Dirt Trail (Tileable)" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">trail-dirt-straight</div>
+          <span class="parallax">p=0.9</span>
+        </div>
+        <div class="desc">Seamlessly tileable horizontal dirt trail with soft edges and subtle ruts</div>
+        <div class="tags">
+          <span class="tag cat">terrain</span>
+          <span class="tag role">ground</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×180</span>
+        </div>
+        <div class="path-row">
+          <code class="path">terrain/trail-dirt-straight.svg</code>
+          <button class="copy" data-copy="terrain/trail-dirt-straight.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="terrain" data-role="ground" data-tileable="false" data-search="trail-dirt-curve curving dirt trail terrain ground generic modular s-curve dirt trail piece for perspective paths trail dirt curve bend modular">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="terrain/trail-dirt-curve.svg" alt="Curving Dirt Trail" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">trail-dirt-curve</div>
+          <span class="parallax">p=0.9</span>
+        </div>
+        <div class="desc">Generic modular S-curve dirt trail piece for perspective paths</div>
+        <div class="tags">
+          <span class="tag cat">terrain</span>
+          <span class="tag role">ground</span>
+          
+          <span class="tag">900×420</span>
+        </div>
+        <div class="path-row">
+          <code class="path">terrain/trail-dirt-curve.svg</code>
+          <button class="copy" data-copy="terrain/trail-dirt-curve.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="trees" data-role="midground" data-tileable="false" data-search="tree-acacia-wide wide umbrella acacia trees midground classic wide umbrella acacia tree (separate trunk, canopy, shadow groups) tree acacia savannah modular sway-ready">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="trees/tree-acacia-wide.svg" alt="Wide Umbrella Acacia" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">tree-acacia-wide</div>
+          <span class="parallax">p=0.6</span>
+        </div>
+        <div class="desc">Classic wide umbrella acacia tree (separate trunk, canopy, shadow groups)</div>
+        <div class="tags">
+          <span class="tag cat">trees</span>
+          <span class="tag role">midground</span>
+          
+          <span class="tag">640×480</span>
+        </div>
+        <div class="path-row">
+          <code class="path">trees/tree-acacia-wide.svg</code>
+          <button class="copy" data-copy="trees/tree-acacia-wide.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="trees" data-role="midground" data-tileable="false" data-search="tree-acacia-tall tall umbrella acacia trees midground tall slender savannah acacia tree (separate trunk & canopy groups) tree acacia tall savannah sway-ready">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="trees/tree-acacia-tall.svg" alt="Tall Umbrella Acacia" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">tree-acacia-tall</div>
+          <span class="parallax">p=0.6</span>
+        </div>
+        <div class="desc">Tall slender savannah acacia tree (separate trunk & canopy groups)</div>
+        <div class="tags">
+          <span class="tag cat">trees</span>
+          <span class="tag role">midground</span>
+          
+          <span class="tag">460×560</span>
+        </div>
+        <div class="path-row">
+          <code class="path">trees/tree-acacia-tall.svg</code>
+          <button class="copy" data-copy="trees/tree-acacia-tall.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="trees" data-role="midground" data-tileable="false" data-search="tree-forest-broad broad forest tree trees midground full leafy broad forest tree (separate trunk & canopy for swaying) tree forest broad modular sway-ready">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="trees/tree-forest-broad.svg" alt="Broad Forest Tree" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">tree-forest-broad</div>
+          <span class="parallax">p=0.7</span>
+        </div>
+        <div class="desc">Full leafy broad forest tree (separate trunk & canopy for swaying)</div>
+        <div class="tags">
+          <span class="tag cat">trees</span>
+          <span class="tag role">midground</span>
+          
+          <span class="tag">480×560</span>
+        </div>
+        <div class="path-row">
+          <code class="path">trees/tree-forest-broad.svg</code>
+          <button class="copy" data-copy="trees/tree-forest-broad.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="trees" data-role="midground" data-tileable="false" data-search="tree-forest-tall tall woodland tree trees midground tall layered woodland tree (separate trunk & canopy groups) tree forest tall woodland sway-ready">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="trees/tree-forest-tall.svg" alt="Tall Woodland Tree" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">tree-forest-tall</div>
+          <span class="parallax">p=0.7</span>
+        </div>
+        <div class="desc">Tall layered woodland tree (separate trunk & canopy groups)</div>
+        <div class="tags">
+          <span class="tag cat">trees</span>
+          <span class="tag role">midground</span>
+          
+          <span class="tag">340×620</span>
+        </div>
+        <div class="path-row">
+          <code class="path">trees/tree-forest-tall.svg</code>
+          <button class="copy" data-copy="trees/tree-forest-tall.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="trees" data-role="foreground" data-tileable="false" data-search="branch-framing framing foliage branch trees foreground reusable foreground branch; flip horizontally for left/right framing branch framing foreground foliage mirrorable">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="trees/branch-framing.svg" alt="Framing Foliage Branch" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">branch-framing</div>
+          <span class="parallax">p=1.15</span>
+        </div>
+        <div class="desc">Reusable foreground branch; flip horizontally for left/right framing</div>
+        <div class="tags">
+          <span class="tag cat">trees</span>
+          <span class="tag role">foreground</span>
+          
+          <span class="tag">380×260</span>
+        </div>
+        <div class="path-row">
+          <code class="path">trees/branch-framing.svg</code>
+          <button class="copy" data-copy="trees/branch-framing.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="foliage" data-role="foreground" data-tileable="false" data-search="bush-forest-round round forest bush foliage foreground standalone rounded forest bush with 3 shading layers bush shrub forest standalone">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="foliage/bush-forest-round.svg" alt="Round Forest Bush" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">bush-forest-round</div>
+          <span class="parallax">p=1.05</span>
+        </div>
+        <div class="desc">Standalone rounded forest bush with 3 shading layers</div>
+        <div class="tags">
+          <span class="tag cat">foliage</span>
+          <span class="tag role">foreground</span>
+          
+          <span class="tag">260×170</span>
+        </div>
+        <div class="path-row">
+          <code class="path">foliage/bush-forest-round.svg</code>
+          <button class="copy" data-copy="foliage/bush-forest-round.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="foliage" data-role="foreground" data-tileable="false" data-search="bush-forest-wide wide forest shrub foliage foreground wide low forest shrub cluster for ground edges bush shrub wide forest edge">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="foliage/bush-forest-wide.svg" alt="Wide Forest Shrub" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">bush-forest-wide</div>
+          <span class="parallax">p=1.08</span>
+        </div>
+        <div class="desc">Wide low forest shrub cluster for ground edges</div>
+        <div class="tags">
+          <span class="tag cat">foliage</span>
+          <span class="tag role">foreground</span>
+          
+          <span class="tag">380×160</span>
+        </div>
+        <div class="path-row">
+          <code class="path">foliage/bush-forest-wide.svg</code>
+          <button class="copy" data-copy="foliage/bush-forest-wide.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="foliage" data-role="midground" data-tileable="false" data-search="bush-savannah-dry savannah scrub bush foliage midground warm olive savannah scrub bush bush savannah dry scrub">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="foliage/bush-savannah-dry.svg" alt="Savannah Scrub Bush" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">bush-savannah-dry</div>
+          <span class="parallax">p=0.85</span>
+        </div>
+        <div class="desc">Warm olive savannah scrub bush</div>
+        <div class="tags">
+          <span class="tag cat">foliage</span>
+          <span class="tag role">midground</span>
+          
+          <span class="tag">260×150</span>
+        </div>
+        <div class="path-row">
+          <code class="path">foliage/bush-savannah-dry.svg</code>
+          <button class="copy" data-copy="foliage/bush-savannah-dry.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="foliage" data-role="foreground" data-tileable="false" data-search="grass-tuft-green green grass tuft foliage foreground standalone green grass tuft anchored at bottom center grass tuft green clump standalone">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="foliage/grass-tuft-green.svg" alt="Green Grass Tuft" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">grass-tuft-green</div>
+          <span class="parallax">p=1.0</span>
+        </div>
+        <div class="desc">Standalone green grass tuft anchored at bottom center</div>
+        <div class="tags">
+          <span class="tag cat">foliage</span>
+          <span class="tag role">foreground</span>
+          
+          <span class="tag">170×124</span>
+        </div>
+        <div class="path-row">
+          <code class="path">foliage/grass-tuft-green.svg</code>
+          <button class="copy" data-copy="foliage/grass-tuft-green.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="foliage" data-role="foreground" data-tileable="false" data-search="grass-tuft-golden golden grass tuft foliage foreground standalone tall golden savannah grass tuft grass tuft golden savannah standalone">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="foliage/grass-tuft-golden.svg" alt="Golden Grass Tuft" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">grass-tuft-golden</div>
+          <span class="parallax">p=1.0</span>
+        </div>
+        <div class="desc">Standalone tall golden savannah grass tuft</div>
+        <div class="tags">
+          <span class="tag cat">foliage</span>
+          <span class="tag role">foreground</span>
+          
+          <span class="tag">170×144</span>
+        </div>
+        <div class="path-row">
+          <code class="path">foliage/grass-tuft-golden.svg</code>
+          <button class="copy" data-copy="foliage/grass-tuft-golden.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="foliage" data-role="foreground" data-tileable="true" data-search="grass-strip-seamless seamless foreground grass strip foliage foreground seamlessly tileable foreground grass silhouette strip for parallax grass strip foreground tileable seamless parallax">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="foliage/grass-strip-seamless.svg" alt="Seamless Foreground Grass Strip" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">grass-strip-seamless</div>
+          <span class="parallax">p=1.2</span>
+        </div>
+        <div class="desc">Seamlessly tileable foreground grass silhouette strip for parallax</div>
+        <div class="tags">
+          <span class="tag cat">foliage</span>
+          <span class="tag role">foreground</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×200</span>
+        </div>
+        <div class="path-row">
+          <code class="path">foliage/grass-strip-seamless.svg</code>
+          <button class="copy" data-copy="foliage/grass-strip-seamless.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="ground-details" data-role="detail" data-tileable="false" data-search="rock-small small rock ground-details detail standalone shaded rock prop with ground shadow rock stone prop ground">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="ground-details/rock-small.svg" alt="Small Rock" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">rock-small</div>
+          <span class="parallax">p=0.95</span>
+        </div>
+        <div class="desc">Standalone shaded rock prop with ground shadow</div>
+        <div class="tags">
+          <span class="tag cat">ground-details</span>
+          <span class="tag role">detail</span>
+          
+          <span class="tag">140×90</span>
+        </div>
+        <div class="path-row">
+          <code class="path">ground-details/rock-small.svg</code>
+          <button class="copy" data-copy="ground-details/rock-small.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="ground-details" data-role="detail" data-tileable="false" data-search="rock-cluster rock cluster ground-details detail three-stone ground cluster prop rocks cluster stones prop ground">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="ground-details/rock-cluster.svg" alt="Rock Cluster" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">rock-cluster</div>
+          <span class="parallax">p=0.95</span>
+        </div>
+        <div class="desc">Three-stone ground cluster prop</div>
+        <div class="tags">
+          <span class="tag cat">ground-details</span>
+          <span class="tag role">detail</span>
+          
+          <span class="tag">240×120</span>
+        </div>
+        <div class="path-row">
+          <code class="path">ground-details/rock-cluster.svg</code>
+          <button class="copy" data-copy="ground-details/rock-cluster.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="ground-details" data-role="detail" data-tileable="false" data-search="pebbles-scatter scattered pebbles ground-details detail small scatter of loose pebbles and gravel pebbles gravel decal ground scatter">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="ground-details/pebbles-scatter.svg" alt="Scattered Pebbles" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">pebbles-scatter</div>
+          <span class="parallax">p=1.0</span>
+        </div>
+        <div class="desc">Small scatter of loose pebbles and gravel</div>
+        <div class="tags">
+          <span class="tag cat">ground-details</span>
+          <span class="tag role">detail</span>
+          
+          <span class="tag">160×60</span>
+        </div>
+        <div class="path-row">
+          <code class="path">ground-details/pebbles-scatter.svg</code>
+          <button class="copy" data-copy="ground-details/pebbles-scatter.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="ground-details" data-role="detail" data-tileable="false" data-search="footprint-large large animal footprint ground-details detail single reusable large animal footprint decal footprint track decal ground detail">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="ground-details/footprint-large.svg" alt="Large Animal Footprint" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">footprint-large</div>
+          <span class="parallax">p=1.0</span>
+        </div>
+        <div class="desc">Single reusable large animal footprint decal</div>
+        <div class="tags">
+          <span class="tag cat">ground-details</span>
+          <span class="tag role">detail</span>
+          
+          <span class="tag">120×84</span>
+        </div>
+        <div class="path-row">
+          <code class="path">ground-details/footprint-large.svg</code>
+          <button class="copy" data-copy="ground-details/footprint-large.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="ground-details" data-role="detail" data-tileable="false" data-search="scuff-dirt dirt scuff mark ground-details detail subtle dirt skid/scuff mark decal scuff skid dirt decal">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="ground-details/scuff-dirt.svg" alt="Dirt Scuff Mark" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">scuff-dirt</div>
+          <span class="parallax">p=1.0</span>
+        </div>
+        <div class="desc">Subtle dirt skid/scuff mark decal</div>
+        <div class="tags">
+          <span class="tag cat">ground-details</span>
+          <span class="tag role">detail</span>
+          
+          <span class="tag">120×36</span>
+        </div>
+        <div class="path-row">
+          <code class="path">ground-details/scuff-dirt.svg</code>
+          <button class="copy" data-copy="ground-details/scuff-dirt.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="ground-details" data-role="detail" data-tileable="false" data-search="fallen-leaves fallen leaves ground-details detail cluster of fallen autumn/forest leaves leaves fallen decal ground scatter">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="ground-details/fallen-leaves.svg" alt="Fallen Leaves" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">fallen-leaves</div>
+          <span class="parallax">p=1.0</span>
+        </div>
+        <div class="desc">Cluster of fallen autumn/forest leaves</div>
+        <div class="tags">
+          <span class="tag cat">ground-details</span>
+          <span class="tag role">detail</span>
+          
+          <span class="tag">140×64</span>
+        </div>
+        <div class="path-row">
+          <code class="path">ground-details/fallen-leaves.svg</code>
+          <button class="copy" data-copy="ground-details/fallen-leaves.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="atmosphere" data-role="overlay" data-tileable="false" data-search="cloud-soft soft morning cloud atmosphere overlay standalone warm morning cloud for sky parallax cloud sky soft warm parallax">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="atmosphere/cloud-soft.svg" alt="Soft Morning Cloud" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">cloud-soft</div>
+          <span class="parallax">p=0.12</span>
+        </div>
+        <div class="desc">Standalone warm morning cloud for sky parallax</div>
+        <div class="tags">
+          <span class="tag cat">atmosphere</span>
+          <span class="tag role">overlay</span>
+          
+          <span class="tag">420×160</span>
+        </div>
+        <div class="path-row">
+          <code class="path">atmosphere/cloud-soft.svg</code>
+          <button class="copy" data-copy="atmosphere/cloud-soft.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="atmosphere" data-role="overlay" data-tileable="false" data-search="fog-bank rolling fog bank atmosphere overlay translucent low rolling fog bank fog mist clouds overlay atmosphere">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="atmosphere/fog-bank.svg" alt="Rolling Fog Bank" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">fog-bank</div>
+          <span class="parallax">p=0.45</span>
+        </div>
+        <div class="desc">Translucent low rolling fog bank</div>
+        <div class="tags">
+          <span class="tag cat">atmosphere</span>
+          <span class="tag role">overlay</span>
+          
+          <span class="tag">680×180</span>
+        </div>
+        <div class="path-row">
+          <code class="path">atmosphere/fog-bank.svg</code>
+          <button class="copy" data-copy="atmosphere/fog-bank.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="atmosphere" data-role="overlay" data-tileable="true" data-search="mist-veil horizontal mist veil (tileable) atmosphere overlay soft vertical-fade horizontal mist band for depth separation mist haze depth tileable overlay">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="atmosphere/mist-veil.svg" alt="Horizontal Mist Veil (Tileable)" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">mist-veil</div>
+          <span class="parallax">p=0.35</span>
+        </div>
+        <div class="desc">Soft vertical-fade horizontal mist band for depth separation</div>
+        <div class="tags">
+          <span class="tag cat">atmosphere</span>
+          <span class="tag role">overlay</span>
+          <span class="tag tile">tileable</span>
+          <span class="tag">1920×260</span>
+        </div>
+        <div class="path-row">
+          <code class="path">atmosphere/mist-veil.svg</code>
+          <button class="copy" data-copy="atmosphere/mist-veil.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="atmosphere" data-role="overlay" data-tileable="false" data-search="dust-puff dust puff atmosphere overlay stylized dust puff for footsteps, landings, and impacts dust puff fx impact footstep">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="atmosphere/dust-puff.svg" alt="Dust Puff" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">dust-puff</div>
+          <span class="parallax">p=1.0</span>
+        </div>
+        <div class="desc">Stylized dust puff for footsteps, landings, and impacts</div>
+        <div class="tags">
+          <span class="tag cat">atmosphere</span>
+          <span class="tag role">overlay</span>
+          
+          <span class="tag">160×100</span>
+        </div>
+        <div class="path-row">
+          <code class="path">atmosphere/dust-puff.svg</code>
+          <button class="copy" data-copy="atmosphere/dust-puff.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-category="atmosphere" data-role="overlay" data-tileable="false" data-search="light-mote glowing light mote atmosphere overlay single glowing floating particle / dust mote mote particle glow light ambient">
+      <div class="thumb">
+        <div class="img-wrap">
+          <img src="atmosphere/light-mote.svg" alt="Glowing Light Mote" loading="lazy">
+        </div>
+      </div>
+      <div class="meta">
+        <div class="title-row">
+          <div class="name">light-mote</div>
+          <span class="parallax">p=0.75</span>
+        </div>
+        <div class="desc">Single glowing floating particle / dust mote</div>
+        <div class="tags">
+          <span class="tag cat">atmosphere</span>
+          <span class="tag role">overlay</span>
+          
+          <span class="tag">48×48</span>
+        </div>
+        <div class="path-row">
+          <code class="path">atmosphere/light-mote.svg</code>
+          <button class="copy" data-copy="atmosphere/light-mote.svg">Copy</button>
+        </div>
+      </div>
+    </div>
+</main>
+<script>
+  const cards = [...document.querySelectorAll('.card')];
+  const btns = [...document.querySelectorAll('.filter')];
+  const search = document.getElementById('search');
+  const tileOnly = document.getElementById('tileOnly');
+  const bgBtns = [...document.querySelectorAll('.bg-btn')];
+  let activeCat = 'all';
+
+  function update() {
+    const q = search.value.trim().toLowerCase();
+    const tOnly = tileOnly.checked;
+    for (const c of cards) {
+      const matchCat = activeCat === 'all' || c.dataset.category === activeCat;
+      const matchQ = !q || c.dataset.search.includes(q);
+      const matchTile = !tOnly || c.dataset.tileable === 'true';
+      c.classList.toggle('hidden', !(matchCat && matchQ && matchTile));
+    }
+  }
+  btns.forEach(b => b.addEventListener('click', () => {
+    btns.forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    activeCat = b.dataset.cat;
+    update();
+  }));
+  search.addEventListener('input', update);
+  tileOnly.addEventListener('change', update);
+  bgBtns.forEach(b => b.addEventListener('click', () => {
+    bgBtns.forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    document.body.className = b.dataset.bg;
+  }));
+  document.addEventListener('click', e => {
+    if (!e.target.classList.contains('copy')) return;
+    navigator.clipboard?.writeText(e.target.dataset.copy);
+    const old = e.target.textContent;
+    e.target.textContent = 'Copied!';
+    setTimeout(() => e.target.textContent = old, 900);
+  });
+</script>
+</body>
+</html>
